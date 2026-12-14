@@ -1,5 +1,7 @@
 # Fraud First Aid
 
+![Project illustration](docs/media/banner.svg)
+
 **A guided first-response workspace for suspected digital financial fraud.**
 
 Python · Flask · JavaScript · Source-linked decision rules
@@ -79,3 +81,5 @@ For India: [National Cyber Crime Reporting Portal](https://cybercrime.gov.in/) a
 [2.3 — country selection and screenshot workflows](docs/v2/RELEASE_NOTES_2_3.md) · [2.2 — follow-up and evidence](docs/v2/RELEASE_NOTES_2_2.md) · [2.1 — guided intake](docs/v2/RELEASE_NOTES_2_1.md)
 
 Developed from the original DECAcode 2026 Wall Street Wolves project. Retain team attribution and obtain the appropriate approvals for publication, deployment or competition reuse.
+
+For historical reports, source reviews and existing review screenshots, see the [documentation index](docs/INDEX.md).
